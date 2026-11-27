@@ -42,3 +42,8 @@ Useful contributions include new narrowly scoped rules with benign and risky exa
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+
+## Join the community
+
+Join the madebylouis Discord server to chat with the community, explore services, and discuss project ideas: https://discord.gg/fMAZsuzt39
